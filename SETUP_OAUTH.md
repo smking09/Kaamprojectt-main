@@ -29,7 +29,7 @@ in `.env` and `auth-social.js` need real values.
 5. While in development mode, only users listed as Testers/Admins on the
    app can log in. Submit for App Review before opening it to everyone.
 
-## 3. Apply the database migration
+## 3. Apply the database 
 
 If you already have a `kam_app` database with users in it:
 
